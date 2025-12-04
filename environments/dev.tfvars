@@ -1,6 +1,6 @@
 resource_groups = {
   rg1 = {
-    name     = "rit-hrutviatri"
+    name     = "rit-rg1"
     location = "North Europe"
   }
 }
